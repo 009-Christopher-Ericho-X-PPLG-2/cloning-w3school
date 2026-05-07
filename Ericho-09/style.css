@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    width: 100%;
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+.navbar .kiri,.navbar .kanan, .kanan div, .kiri div {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .kanan img {
+    width: 10px;
+    height: auto;
+}
+
+.kanan-b {
+    background-color: white;
+    border: none;
+    border-radius: 1.2rem;
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+}
+
+.kanan-b:hover {
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.kiri input {
+    border-radius: 1.4rem;
+    height: 2.2rem;
+    width: 15rem;
+    border: 1px solid gray;
+    padding: 0 1rem;
+}
+
+.kiri input::placeholder {
+    font-style: italic;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.but1 {
+    height: 2.5rem;
+    width: 6rem;
+    border-radius: 0.5rem;
+    border: none;
+    background-color: #04aa6d;
+    color: white;
+    font-weight: 700;
+    margin: 0 1rem;
+}
+
+.but1:hover {
+    background-color: #039e65;
+    cursor: pointer;
+}
+
+.navbar {
+    height: 4rem;
+    align-items: center;
+    background-color: white;
+}
+
+.buttons {
+    display: flex;
+}
+
+button {
+    border: none;
+}
+
+.buttons button{
+    height: 4rem;
+    align-items: center;
+    padding:  0 1.2rem;
+    margin: 0;
+    font-size: 1rem;
+    background-color: white;
+}
+
+.buttons button:hover {
+    background-color: #04aa6d;
+    color: white;
+    cursor: pointer;
+}
+
+#logo {
+    height: 40px;
+    width: 40px;
+    margin: 0 1rem;
+}
+
+.hero {
+    background-color: #282a35;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 7rem;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.hero h1 {
+    font-size: 4rem;
+}
+
+.hero .text-1 {
+    margin-top: 2rem;
+    color: #fff4a3;
+    font-weight: 700;
+    font-size: 1.35rem;
+}
+
+.hero input {
+    margin-top: 3rem;
+    height: 3rem;
+    width: 30rem;
+    border-top-left-radius: 1.5rem;
+    border-bottom-left-radius: 1.5rem;
+    padding: 0 2rem;
+    box-shadow: none;
+    border: none;
+}
+
+.hero input::placeholder{
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.hero a {
+    color: white;
+    margin: 2rem 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    padding-bottom: 1rem;
+}
+
+.input {
+    display: flex;
+    align-items: end;
+}
+
+.input button {
+    background-color: #039e65;
+    width: 7rem;
+    height: 3rem;
+    border: none;
+    border-top-right-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+}
+
+.input button:hover {
+    cursor: pointer;
+}
+
+.input button img {
+    height: 1rem;
+    color: white;
+}
+
+.html {
+    background-color:#d9eee1;
+    font-family: "Noto Sans", sans-serif;
+    padding-bottom: 4rem;
+}
+
+.html-0 {
+    display: flex;
+    justify-content: center;
+    padding-top: 4rem;
+}
+
+.html-1 ,.css-1,.java-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10rem;
+    font-weight: 700;
+}
+
+.html-1 h2 ,.css-1 h2,.java-1 h2{
+    font-size: 5.5rem
+}
+
+.html-1 p ,.css-1 p ,.java-1 p{
+    font-weight: 600;
+}
+
+.html-1 button ,.css-1 button,.java-1 button{
+    border: none;
+    border-radius: 2.5rem;
+    height: 3rem;
+    width: 15rem;
+    margin-top: 1.5rem ;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.button-green {
+    color: white;
+    background-color: #04aa6d;
+}
+
+.button-green:hover {
+    background-color: #059862;
+}
+
+.button-yellow {
+    background-color: #fff4a3;
+}
+
+.button-yellow:hover {
+    background-color: #fff080;
+}
+
+.button-black {
+    color: white;
+    background-color: #282a35;
+}
+
+.button-black:hover {
+    background-color: black;
+}
+
+.button-pink {
+    background-color: #ffc0c7;
+}
+
+.button-pink:hover {
+    background-color: #ffb3bb;
+}
+
+.button-white {
+    background-color: white;
+}
+
+.button-white:hover {
+    background-color: #e7e9eb;
+}
+
+.html-1 button:hover ,.css-1 button:hover ,.java-1 button:hover{
+    cursor: pointer;
+}
+
+.html-2 ,.css-2,.java-2{
+    width: 30rem; 
+    background-color: #e7e9eb;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 0.5rem rgb(0, 0, 0,0.25);
+    padding: 2rem 1rem 1rem;
+    /* ----- top  left down right */
+}
+
+.java-2 {
+    color: black;
+}
+
+.html-2 h2 {
+    font-weight: 600;
+}
+
+.html-ex , .css-ex , .java-ex{
+    border-left: #04aa6d solid 0.3rem;
+    background-color: white;
+    margin: 1rem 0 ;
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: Consolas, monaco, monospace;
+    font-weight: 500;
+}
+
+.html-ex p ,.css-ex p ,.java-ex p{
+    line-height: 1.5rem;
+}
+.doc-color {
+    color: slategray;
+}
+
+.tagn-color {
+    color: #905;
+}
+
+.tag-color {
+    color: #999;
+}
+
+.text-color {
+    color: black;
+}
+
+.try-it {
+    background-color: #04aa6d;
+    color: white;
+    height: 3rem; 
+    border-radius: 3rem; 
+    width: 10rem; 
+    font-size: 1rem; 
+    font-weight: 600;
+}
+
+.try-it:hover {
+    background-color: #059862;
+    cursor: pointer;
+}
+
+.css {
+    background-color: #fff4a3;
+    font-family: "Noto Sans", sans-serif;
+    padding-bottom: 4rem;
+}
+
+.css-0 ,.java-0 {
+    display: flex;
+    justify-content: center;
+    padding-top: 4rem;
+}
+
+.css-prop {
+    color:#d73a49;
+}
+
+.css-value {
+    color: #005cc5;
+}
+
+.java {
+    background-color: #282a35;
+    font-family: "Noto Sans", sans-serif;
+    padding-bottom: 4rem;
+    color: white;
+}
+
+.java-prop {
+    color: #008000;
+}
